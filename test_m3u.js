@@ -2,7 +2,7 @@ var assert = require('assert');
 var parseM3U = require('./m3u.js');
 
 var r = parseM3U([
-  '#EXTM3U',
+  '\uFEFF#EXTM3U', // BOM в начале файла
   '#EXTINF:-1 tvg-id="X1" group-title="Новости, РФ",Россия 24, HD',
   'http://a/1.m3u8',
   '#EXTINF:-1,Без группы',
